@@ -391,25 +391,20 @@ header {
     animation: cardEntrance 0.8s ease forwards;
 }
 
-.membership-card-np,
-.membership-card-bronze,
-.membership-card-silver,
-.membership-card-gold:nth-child(1) {
+.membership-cards > :nth-child(1) {
     animation-delay: 0.1s;
 }
 
-.membership-card-np,
-.membership-card-bronze,
-.membership-card-silver,
-.membership-card-gold:nth-child(2) {
+.membership-cards > :nth-child(2) {
     animation-delay: 0.3s;
 }
 
-.membership-card-np,
-.membership-card-bronze,
-.membership-card-silver,
-.membership-card-gold:nth-child(3) {
+.membership-cards > :nth-child(3) {
     animation-delay: 0.5s;
+}
+
+.membership-cards > :nth-child(4) {
+    animation-delay: 0.7s;
 }
 
 @keyframes cardEntrance {

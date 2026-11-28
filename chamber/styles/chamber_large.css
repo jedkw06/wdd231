@@ -12,12 +12,6 @@
 
 /* header */
 
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-
     .menu-btn {
         display: none;
     }
@@ -34,12 +28,8 @@
     .navigation a {
         width: auto;
         padding: 0.5rem 1rem;
-        color: var(--color--warm-alabaster);
+        color: var(--color-warm-alabaster);
         border-radius: 4px;
-    }
-
-    .navigation a:hover {
-        background-color: var(--color-karro-terracotta);
     }
 
 /* main */
@@ -65,10 +55,7 @@
 }
 
 .hero-img img {
-    display: block;
-    width: 100%;
     height: auto;
-    object-fit: cover;
 }
 
 .join-layout {

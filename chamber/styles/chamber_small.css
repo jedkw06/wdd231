@@ -438,6 +438,19 @@ header {
     background-color: lightgray;
 }
 
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.application-section,
+.membership-section {
+    min-width: 0;
+}
 
 /* footer */
 

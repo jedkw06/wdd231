@@ -36,15 +36,3 @@ closeButtons.forEach((button) => {
     });
 
 });
-
-document.querySelectorAll("dialog").forEach((modal) => {
-
-    modal.addEventListener("click", (event) => {
-
-        if (event.target === modal) {
-            modal.close();
-        }
-
-    });
-
-});

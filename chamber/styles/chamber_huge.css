@@ -1,0 +1,17 @@
+@media screen and (min-width: 64rem) {
+    .places {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .places div {
+        grid-template-areas: 
+        "img name"
+        "description description"
+        "address button";
+    }
+
+    .places {
+        min-height: 1500px;
+    }
+}

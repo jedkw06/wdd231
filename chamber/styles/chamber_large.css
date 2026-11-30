@@ -60,6 +60,21 @@
 
 .join-layout {
         grid-template-columns: 1.5fr 1fr;
+}
+
+.places div {
+    grid-template-areas:
+        "img name"
+        "img description"
+        "img address"
+        "img button"
+        ;
+}
+
+    .places img:hover {
+       filter: blur(1px) grayscale(25%);
+       transform: scale(.95);
+       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     }
 
 /* footer */

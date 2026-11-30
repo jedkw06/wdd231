@@ -6,16 +6,9 @@
     --color-gold-highveld: #D49A1A;
     --color-karro-terracotta: #C84B31;
     --color-warm-alabaster: #F8F9FA;
-    --color-charcoal-ink: #1E242B;
     color: var(--color-charcoal-ink);
     background-color:var(--color-warm-alabaster);
 }
-
-/* html */
-
-/* head */
-
-/* body */
 
 /* header */
 
@@ -28,7 +21,7 @@ header {
     padding: 0.75rem;
     color: var(--color-deep-navy);
     background-color: var(--color-gold-highveld);
-    border-bottom: 2px solid var(--color-charcoal-ink);
+    border-bottom: 2px solid var(--color-deep-navy);
 }
 
 .logo {
@@ -91,6 +84,7 @@ header {
     box-sizing: border-box;
     background-color: var(--color-springbok-green);
     transition: background-color 0.3s ease;
+    color: var(--color-warm-alabaster);
 }
 
 .navigation a:hover {
@@ -145,7 +139,7 @@ header {
 
 .filters button {
     padding: 0.5rem 1.5rem;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     background-color: white;
     cursor: pointer;
     transition: background-color 0.3s ease;
@@ -167,7 +161,7 @@ header {
 
 #business-list.grid section {
      background-color: lightgray;
-     border: 1px solid black;
+     border: 1px solid var(--color-deep-navy);
     padding: 1rem;
     border-radius: 6px;
     display: grid;
@@ -237,7 +231,7 @@ header {
 #current-weather {
     text-align: center;
     padding: 1rem;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     background-color: lightgray;
     color: var(--color-deep-navy);
@@ -246,7 +240,7 @@ header {
 }
 
 .events p {
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     background-color: lightgray;
     padding: 1rem;
@@ -264,7 +258,7 @@ header {
     padding: 1rem;
     text-align: center;
     border-radius: 8px;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     background-color: lightgray;
     color: var(--color-deep-navy);
     font-weight: 500;
@@ -282,7 +276,7 @@ header {
 
 .spotlight-card {
     padding: 1rem;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     text-align: center;
     background-color: lightgray;
@@ -312,7 +306,7 @@ header {
 }
 
 .application-section fieldset {
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     padding: 2rem;
     margin-bottom: 2rem;
@@ -338,7 +332,7 @@ header {
     width: 100%;
     padding: 1rem;
     margin-top: 1rem;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     font: inherit;
     box-sizing: border-box;
@@ -347,7 +341,7 @@ header {
 .submit-button {
     background-color: var(--color-springbok-green);
     color: var(--color-warm-alabaster);
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     padding: 1rem;
     border-radius: 8px;
     font-weight: 500;
@@ -384,7 +378,7 @@ header {
 .membership-card-silver,
 .membership-card-gold {
     padding: 1rem;
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     text-align: center;
     opacity: 0;
@@ -421,7 +415,7 @@ header {
 
 .membership-cards button {
     background-color: var(--color-warm-alabaster);
-    border: 1px solid black;
+    border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     color: black;
     font-weight: 500;
@@ -447,6 +441,53 @@ header {
     min-width: 0;
 }
 
+.places {
+    min-height: 2000px;
+}
+
+.places div {
+    display: grid;
+    border: 1px solid var(--color-deep-navy);
+    background-color: lightgray;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 1rem;
+    grid-template-areas: 
+    "name"
+    "img"
+    "description"
+    "address"
+    "button";
+}
+
+.places div h2 {
+    grid-area: name;
+    padding: 1rem;
+}
+
+.places div img {
+    grid-area: img;
+}
+
+.places div p {
+    grid-area: description;
+    padding: 1rem;
+}
+
+.places div address {
+    grid-area: address;
+    padding: 1rem;
+}
+
+.places div button {
+    grid-area: button;
+    margin: .5rem;
+}
+
+#welcome {
+    padding: 1rem;
+}
+
 /* footer */
 
 .my-foot {
@@ -458,7 +499,7 @@ header {
     gap: 20px;
     width: 100%;
     box-sizing: border-box;
-    border-top: 1px solid black;
+    border-top: 1px solid var(--color-deep-navy);
     margin-top: 20px;
 }
 
@@ -483,33 +524,18 @@ header {
 .the-socials {
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 15px;
 }
 
 .the-socials a {
-    display: flex;
     width: 60px;
-    height: 60px;
-    align-items: center;
-    justify-content: center;
 }
 
 .the-socials svg {
-    width: 25px;
     height: 25px;
+    width: 25px;
     fill: var(--color-deep-navy);
     transition: background-color 0.3s ease;
-}
-
-.the-socials svg:hover {
-    fill: var(--color-warm-alabaster);
-}
-
-.the-socials img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
 }
 
 .my-info {

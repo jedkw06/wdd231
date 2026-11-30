@@ -3,13 +3,13 @@ export const places = [
         name: "Table Mountain",
         address: "5821 Tafelberg Road, Table Mountain Nature Reserve (Gardens), Cape Town, 8001",
         description: "Table mountain is Cape Town's famous flat topped landmark. Take the cable-carts for a scenic view, or make the trek via hiking trails to reach the summit! once there, enjoy views over the city and coast.",
-        photoUrl: "images/table-mountain.webp",
+        photoUrl: "images/table_mountain.webp",
     },
        {
         name: "Kirstenbosch Botanical Gardens",
         address: "Rhodes Drive, Newlands, Cape Town, 7735",
         description: "A magnificently beautiful garden on the eastern slopes of Table Mountain. Over 528 hectares of native South African plants and walking trails and the famous Boomslang canopy walkway.",
-        photoUrl: "images/kirstenbosch.wepb",
+        photoUrl: "images/kirstenbosch.webp",
     },
        {
         name: "Cape Point Nature Reserve",
@@ -21,7 +21,7 @@ export const places = [
         name: "Boulders Beach",
         address: "Kleintuin Road, Simon's Town, Cape Town, 7995",
         description: "Famous for its colony of endangered African penguins, coves and boardwalks.",
-        photoUrl: "images/boulders_beach",
+        photoUrl: "images/boulders_beach.webp",
     },
        {
         name: "Clifton Beaches",
@@ -45,6 +45,6 @@ export const places = [
         name: "Distric Six Museum",
         address: "25A Buitenkant Street, District Six, Cape Town, 8001",
         description: "Learn about the community displaced during the apartheid through stories, photos, and exhibits.",
-        photoUrl: "images/district_six.webp",
+        photoUrl: "images/disctrict_six.webp",
     }
 ]

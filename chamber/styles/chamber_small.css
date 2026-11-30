@@ -13,13 +13,11 @@
 /* header */
 
 header {
-    position: relative;
     display: flex;
     min-height: 76px;
     align-items: center;
     justify-content: space-between;
     padding: 0.75rem;
-    color: var(--color-deep-navy);
     background-color: var(--color-gold-highveld);
     border-bottom: 2px solid var(--color-deep-navy);
 }
@@ -54,14 +52,12 @@ header {
     width: 100%;
     background-color: var(--color-springbok-green);
     border-radius: 2px;
-    transition: all 0.3s ease-in-out;
 }
 
 .navigation {
     display: none;
     width: 100%;
     background-color: var(--color-deep-navy);
-    color: var(--color-warm-alabaster);
     flex-direction: column;
     align-items: center;
     gap: 15px;
@@ -99,9 +95,7 @@ header {
 /* main */
 
 .hero-img {
-    position: relative;
     width: 100%;
-    overflow: hidden;
     display: block;
     height: 450px;
     object-fit: cover;
@@ -228,7 +222,6 @@ header {
     border: 1px solid var(--color-deep-navy);
     border-radius: 8px;
     background-color: lightgray;
-    color: var(--color-deep-navy);
     font-weight: 500;
     margin: 1rem;
 }
@@ -254,7 +247,6 @@ header {
     border-radius: 8px;
     border: 1px solid var(--color-deep-navy);
     background-color: lightgray;
-    color: var(--color-deep-navy);
     font-weight: 500;
 }
 
@@ -284,7 +276,6 @@ header {
 }
 
 .application-section {
-    background-color: var(--color-warm-alabaster);
     padding: 2rem;
     border-radius: 8px;
 }
@@ -491,28 +482,22 @@ header {
     background-color: var(--color-gold-highveld);
     padding: 20px;
     gap: 20px;
-    width: 100%;
-    box-sizing: border-box;
     border-top: 1px solid var(--color-deep-navy);
     margin-top: 20px;
 }
 
 .chamber-contact {
-    text-align: left;
     font-size: 0.85rem;
 }
 
 .chamber-contact h2 {
     font-size: 1rem;
     margin-bottom: 5px;
-    color: var(--color-deep-navy);
     font-weight: 700;
 }
 
 .chamber-contact p {
     margin: 3px 0;
-    color: var(--color-deep-navy);
-    font-weight: 400;
 }
 
 .the-socials {
@@ -532,12 +517,10 @@ header {
 }
 
 .my-info {
-    text-align: left;
     font-size: 0.8rem;
 }
 
 .my-info p {
     margin: 3px 0;
     font-weight: 600;
-    color: var(--color-deep-navy);
 }

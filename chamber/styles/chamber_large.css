@@ -1,10 +1,6 @@
 /* html */
 
 @media screen and (min-width: 768px) {
-    .information {
-        grid-template-columns: 2fr 1fr;
-        align-items: start;
-    }
 
 /* head */
 
@@ -51,10 +47,6 @@
 
 .hero-img {
     width: 100%;
-    height: auto;
-}
-
-.hero-img img {
     height: auto;
 }
 

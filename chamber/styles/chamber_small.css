@@ -6,7 +6,7 @@
     --color-gold-highveld: #D49A1A;
     --color-karro-terracotta: #C84B31;
     --color-warm-alabaster: #F8F9FA;
-    color: var(--color-charcoal-ink);
+    color: var(--color-deep-navy);
     background-color:var(--color-warm-alabaster);
 }
 
@@ -29,7 +29,6 @@ header {
     align-items: center;
     gap: 0.5rem;
     font-size: 1.5rem;
-    font-weight: 500;
 }
 
 .mini-logo {
@@ -48,7 +47,6 @@ header {
     background: transparent;
     border: none;
     cursor: pointer;
-    padding: 0;
 }
 
 .menu-btn span {
@@ -104,11 +102,7 @@ header {
     position: relative;
     width: 100%;
     overflow: hidden;
-}
-
-.hero-img img {
     display: block;
-    width: 100%;
     height: 450px;
     object-fit: cover;
 }
@@ -535,7 +529,6 @@ header {
     height: 25px;
     width: 25px;
     fill: var(--color-deep-navy);
-    transition: background-color 0.3s ease;
 }
 
 .my-info {

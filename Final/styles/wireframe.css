@@ -1,0 +1,10 @@
+:root {
+    color-scheme: light;
+    font-family: "DM Sans", sans-serif;
+    --color-red: #E53935;
+    --color-black: #252525;
+    --color-yellow: #ffd740;
+    --color-white: #FFFFFF;
+    color: var(--color-black);
+    background-color:var(--color-white);
+}

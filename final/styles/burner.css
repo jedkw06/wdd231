@@ -1,0 +1,26 @@
+.menu-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    background-color: var(--color-white);
+}
+
+.menu-btn span {
+    height: 3px;
+    width: 100%;
+    background-color: var(--color-black);
+    border-radius: 2px;
+}
+
+
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        </button>

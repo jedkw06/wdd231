@@ -1,5 +1,24 @@
 @media screen and (min-width: 768px) {
 
+.menu-btn {
+        display: none;
+    }
+
+    .navigation {
+        display: flex;
+        position: static;
+        flex-direction: row;
+    }
+
+    .navigation a {
+        width: auto;
+        padding: 1rem;
+        color: var(--color-warm-alabaster);
+        border-right: 1px solid var(--color-white);
+        border-bottom: none;
+        margin-right: 1rem;
+        padding: .5rem;
+    }
 
     
 }

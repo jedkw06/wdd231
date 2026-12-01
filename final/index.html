@@ -12,6 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="styles/final_small.css">
     <link rel="stylesheet" href="styles/final_large.css">
+    <script src="scripts/navigation.js" defer></script>
     <meta property="og:title" content="PokeVault | Home">
     <meta property="og:description" content="The home page for the PokeVault website">
     <meta property="og:image" content="https://Jedkw06.github.io/wdd231/final/images/pokeball.webp">
@@ -23,14 +24,27 @@
         <img class="mini-logo" src="images/pokeball.webp" alt="PokéVault logo">
         <span>PokéVault</span>
         </div>
+        <button class="menu-btn" id="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="navigation" id="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="tcg.html">TCG Expansions</a>
+        </nav>
+    </header>
     <main>
-
+        <h1>Welcome to PokéVault!</h1>
+        <p>PokéVault is your one-stop shop for all things Pokémon! Whether you're a collector, a player, or just a fan of the franchise, we have something for everyone. Explore our wide selection of Pokémon merchandise, including trading cards, plush toys, apparel, and more. Join our community of Pokémon enthusiasts and catch 'em all!</p>
+        <div class="explore">Explore Our Collection</div>
     </main>
     <footer class="my-foot">
         <div class="foot">
             <p>&copy; <span id="currentyear"></span> PokéVault | Gotta Catch 'Em All!</p>
         </div>
-
     </footer>
 </body>
 </html>

@@ -1,0 +1,54 @@
+:root {
+    color-scheme: light;
+    font-family: "DM Sans", sans-serif;
+    --color-red: #E53935;
+    --color-black: #252525;
+    --color-yellow: #ffd740;
+    --color-white: #FFFFFF;
+    color: var(--color-black);
+    background-color:var(--color-white);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main header styles */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    height: auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.5rem;
+}
+
+.mini-logo {
+    display: block;
+    width: 95px;
+    height: 85px;
+    border-radius: 50%;
+}
+
+
+
+/* footer */
+
+.my-foot {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    text-align: center;
+    padding: 1rem;
+}

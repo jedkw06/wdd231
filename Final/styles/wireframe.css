@@ -9,6 +9,13 @@
     background-color:var(--color-white);
 }
 
+.header {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    text-align: center;
+    padding: 1rem;
+}
+
 .red {
     background-color: var(--color-red);
     border: 1px solid var(--color-red);
@@ -30,5 +37,22 @@
 .white {
     background-color: var(--color-white);
     border: 1px solid var(--color-black);
+    padding: 1rem;
+}
+
+.explore {
+    background-color: var(--color-red);
+    color: var(--color-white);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 8px;
+    
+}
+
+.my-foot {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    text-align: center;
     padding: 1rem;
 }

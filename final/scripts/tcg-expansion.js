@@ -45,9 +45,13 @@ function displayResults(data) {
         const rarity = document.createElement("p");
         rarity.textContent = `Rarity: ${cardData.rarity}`;
 
+        const price = document.createElement("p");
+        price.textContent = `Price: $${cardData.price.toFixed(2)}`;
+
         card.appendChild(image);
         card.appendChild(name);
         card.appendChild(rarity);
+        card.appendChild(price);
         tcgExpansions.appendChild(card);
     });
 }

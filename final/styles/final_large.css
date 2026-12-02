@@ -21,5 +21,17 @@
         padding: .5rem;
     }
 
+    .tcg-filters {
+        flex-direction: row;
+    }
+
+    #chase-cards {
+        display: flex;
+        flex-direction: row;
+        grid-template-columns: repeat(5, 1fr);
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
     
 }

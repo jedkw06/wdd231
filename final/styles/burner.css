@@ -33,3 +33,8 @@ journeyBtn.addEventListener("click", () => {
     display.classList.add("journey");
     display.classList.remove("previous");
 })
+
+
+
+flex-direction: column;
+    text-align: center;

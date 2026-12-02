@@ -131,6 +131,12 @@ h1 {
     line-height: 1.5;
 }
 
+.tcg {
+    text-align: center;
+    margin: 1rem;
+    font-size: 1.2rem;
+}
+
 .explore {
     background-color: var(--color-red);
     color: var(--color-white);

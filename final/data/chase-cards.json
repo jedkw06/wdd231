@@ -1,0 +1,179 @@
+{
+    "chase-cards": [
+        {
+            "name": "RGB Mew #B/RGB",
+            "rarity": "Secret rare",
+            "image": "images/rgb-mew.webp",
+            "set": "30th Anniversary",
+            "price": 4121.87
+        },
+        {
+            "name": "Lugia #149",
+            "rarity": "Classic",
+            "image": "images/lugia.webp",
+            "set": "30th Anniversary",
+            "price": 155.14
+        },
+        {
+            "name": "Charizard #4",
+            "rarity": "Classic",
+            "image": "images/charizard.webp",
+            "set": "30th Anniversary",
+            "price": 146.79
+        },
+        {
+            "name": "Mew EX #152",
+            "rarity": "SIR",
+            "image": "images/mew-ex.webp",
+            "set": "30th Anniversary",
+            "price": 72.41
+        },
+        {
+            "name": "Magikarp #203",
+            "rarity": "Classic",
+            "image": "images/magikarp.webp",
+            "set": "30th Anniversary",
+            "price": 69.69
+        },
+        {
+            "name": "Mega Charizard X EX #125",
+            "rarity": "SIR",
+            "image": "images/mcharizard-ex.webp",
+            "set": "Phantasmal Flames",
+            "price": 525.07
+        },
+        {
+            "name": "Mega Charizard X EX #130",
+            "rarity": "MHR",
+            "image": "images/gcharizard.webp",
+            "set": "Phantasmal Flames",
+            "price": 174.85
+        },
+        {
+            "name": "Mega Charizard X EX #109",
+            "rarity": "UR",
+            "image": "images/mcharizard.webp",
+            "set": "Phantasmal Flames",
+            "price": 19.57
+        },
+        {
+            "name": "Mega Sharpedo EX #127",
+            "rarity": "SIR",
+            "image": "images/sharpedo.webp",
+            "set": "Phantasmal Flames",
+            "price": 16.60
+        },
+        {
+            "name": "Dawn #129",
+            "rarity": "SIR",
+            "image": "images/dawn.webp",
+            "set": "Phantasmal Flames",
+            "price": 15.21
+        },
+        {
+            "name": "Mega Darkrai EX #116",
+            "rarity": "SIR",
+            "image": "images/darkrai.webp",
+            "set": "Pitch Black",
+            "price": 140.57
+        },
+        {
+            "name": "Mega Darkrai EX #120",
+            "rarity": "MHR",
+            "image": "images/gdarkrai.webp",
+            "set": "Pitch Black",
+            "price": 127.89
+        },
+        {
+            "name": "Morpeko EX #117",
+            "rarity": "SIR",
+            "image": "images/morpeko.webp",
+            "set": "Pitch Black",
+            "price": 58.90
+        },
+        {
+            "name": "Mega Zeraora EX #114",
+            "rarity": "SIR",
+            "image": "images/zeraora.webp",
+            "set": "Pitch Black",
+            "price": 33.84
+        },
+        {
+            "name": "Mega Chandelure EX #115",
+            "rarity": "SIR",
+            "image": "images/chandelure.webp",
+            "set": "Pitch Black",
+            "price": 26.50
+        },
+        {
+            "name": "Team Rocket's Mewtwo EX #231",
+            "rarity": "SIR",
+            "image": "images/mewtwo.webp",
+            "set": "Destined Rivals",
+            "price": 306.75
+        },
+        {
+            "name": "Cynthia's Garchomp EX #232",
+            "rarity": "SIR",
+            "image": "images/garchomp.webp",
+            "set": "Destined Rivals",
+            "price": 142.20
+        },
+        {
+            "name": "Ethan's Ho-Oh EX #230",
+            "rarity": "SIR",
+            "image": "images/ho-oh.webp",
+            "set": "Destined Rivals",
+            "price": 108.74
+        },
+        {
+            "name": "Team Rockets Nidoking EX #233",
+            "rarity": "SIR",
+            "image": "images/nidoking.webp",
+            "set": "Destined Rivals",
+            "price": 64.84
+        },
+        {
+            "name": "Team Rockets Moltres EX #229",
+            "rarity": "SIR",
+            "image": "images/moltres.webp",
+            "set": "Destined Rivals",
+            "price": 61.56
+        },
+        {
+            "name": "Lillie's Clefairy EX #184",
+            "rarity": "SIR",
+            "image": "images/clefairy.webp",
+            "set": "Journey Together",
+            "price": 78.79
+        },
+        {
+            "name": "Salamance EX #187",
+            "rarity": "SIR",
+            "image": "images/salamance.webp",
+            "set": "Journey Together",
+            "price": 40.76
+        },
+        {
+            "name": "N's Zoroark EX #185",
+            "rarity": "SIR",
+            "image": "images/zoroark.webp",
+            "set": "Journey Together",
+            "price": 25.03
+        },
+        {
+            "name": "Iono's Bellibolt EX #183",
+            "rarity": "SIR",
+            "image": "images/bellibolt.webp",
+            "set": "Journey Together",
+            "price": 22.75
+        },
+        {
+            "name": "Hop's Zacian EX #186",
+            "rarity": "SIR",
+            "image": "images/zacian.webp",
+            "set": "Journey Together",
+            "price": 19.94
+        }
+    ]
+}

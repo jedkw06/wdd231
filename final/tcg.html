@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="styles/final_small.css">
     <link rel="stylesheet" href="styles/final_large.css">
     <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/tcg-expansion.js" defer></script>
     <meta property="og:title" content="PokeVault | TCG Expansions">
     <meta property="og:description" content="The TCG expansions page for the PokeVault website">
     <meta property="og:image" content="https://Jedkw06.github.io/wdd231/final/images/pokeball.webp">
@@ -37,7 +38,26 @@
         </nav>
     </header>
     <main>
-
+        <h1>TCG Expansions</h1>
+        <p class="tcg">Welcome to the TCG Expansions page! Here you can find all the latest Pokémon TCG expansions. (only chase cards are displayed)</p>
+        <div class="tcg-filters">
+            <button class="30th-tcg" id="30th-tcg" data-set="30th Anniversary">
+                <img src="images/30th-tcg.webp" alt="30th Anniversary TCG">
+            </button>
+            <button class="phantasmal-tcg" id="phantasmal-tcg" data-set="Phantasmal Flames">
+                <img src="images/phantasmal-tcg.webp" alt="Phantasmal Flames TCG">
+            </button>
+            <button class="rivals-tcg" id="rivals-tcg" data-set="Destined Rivals">
+                <img src="images/rivals-tcg.webp" alt="Destined Rivals TCG">
+            </button>
+            <button class="black-tcg" id="black-tcg" data-set="Pitch Black">
+                <img src="images/black-tcg.webp" alt="Pitch Black TCG">
+            </button>
+            <button class="journey-tcg" id="journey-tcg" data-set="Journey Together">
+                <img src="images/journey-tcg.webp" alt="Journey TCG">
+            </button>
+        </div>
+        <div id="chase-cards" class="grid"></div>
     </main>
     <footer class="my-foot">
         <div class="foot">

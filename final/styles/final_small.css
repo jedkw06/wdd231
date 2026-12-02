@@ -36,7 +36,7 @@
     top: 100%;
     right: 0;
     z-index: 1;
-    width: 25%;
+    width: 100%;
     padding: 1rem;
     flex-direction: column;
     gap: 1rem;
@@ -104,6 +104,33 @@
 
 /* main */
 
+h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: 800px;
+}
+
+.hero p {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    max-width: 50%;
+    padding: 1rem;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    line-height: 1.5;
+}
+
 .explore {
     background-color: var(--color-red);
     color: var(--color-white);
@@ -114,6 +141,35 @@
     box-sizing: border-box;
 }
 
+.collection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem;
+}
+
+.collection p {
+    text-align: center;
+}
+
+.collection a {
+    color: var(--color-black);
+    font-weight: bold;
+}
+
+.collection a:hover {
+    color: var(--color-red);
+}
+
+.collection img {
+    display: block;
+    width: 30rem;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 2px solid var(--color-black);
+    border-radius: 8px;
+}
 
 
 /* footer */

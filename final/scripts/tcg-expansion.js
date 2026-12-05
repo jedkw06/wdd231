@@ -32,7 +32,7 @@ filterButtons.forEach((button) => {
 function displayResults(data) {
     tcgExpansions.textContent = "";
     data.forEach((cardData) => {
-        let card = document.createElement("div");
+        const card = document.createElement("div");
         card.classList.add("card");
 
         const image = document.createElement("img");

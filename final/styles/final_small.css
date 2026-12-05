@@ -137,6 +137,13 @@ h1 {
     font-size: 1.2rem;
 }
 
+#welcome {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
+
 .tcg-filters {
     display: flex;
     flex-direction: column;

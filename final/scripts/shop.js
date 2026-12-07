@@ -2,6 +2,10 @@ import { merchandise, boosters } from "../data/shop-items.mjs";
 
 const merchandiseArea = document.querySelector("#merchandise");
 const boosterArea = document.querySelector("#boosters");
+const boosterDialog = document.querySelector("#booster-dialog")
+const dialogName = document.querySelector(".dialog-name");
+const dialogInfo = document.querySelector("#dialog-info");
+const closeDialog = document.querySelector("#close-dialog");
 
     merchandise.forEach((merchandise, index) => {
         const card = document.createElement("div");
@@ -43,6 +47,9 @@ const boosterArea = document.querySelector("#boosters");
         image.setAttribute("width", 170)
         image.setAttribute("height", 200)
         button.textContent = "See Details"
+        button.addEventListener("click", () => {
+            showDetails(boosters);
+        });
 
         card.appendChild(name);
         card.appendChild(image);
@@ -50,3 +57,15 @@ const boosterArea = document.querySelector("#boosters");
         card.appendChild(button);
         boosterArea.appendChild(card);
     });
+
+function showDetails(boosters) {
+    dialogName.textContent = boosters.name;
+    dialogInfo.textContent = boosters.info;
+
+    boosterDialog.showModal();
+}
+
+
+closeDialog.addEventListener("click", () => {
+    boosterDialog.close();
+});

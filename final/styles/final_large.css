@@ -33,4 +33,9 @@
         gap: 1rem;
     }
 
+    #chase-cards img:hover {
+        transform: scale(1.1);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        transition: transform 0.3s ease;
+    }
 }

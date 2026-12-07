@@ -150,7 +150,36 @@ h1 {
     align-items: center;
     justify-content: center;
     gap: 1rem;
-    margin-bottom: 1.5rem
+    margin-bottom: 1.5rem;
+    animation: cardEntrance 0.8s ease forwards;
+}
+
+.tcg-filters > :nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.tcg-filters > :nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.tcg-filters > :nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.tcg-filters > :nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 #chase-cards {
@@ -162,7 +191,6 @@ h1 {
     border: 2px solid var(--color-black);
     padding: 1rem;
 }
-
 
 .explore {
     background-color: var(--color-red);
@@ -251,7 +279,25 @@ h1 {
     object-fit: contain;
 }
 
+dialog {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    padding: 2rem;
+    border: 2px solid var(--color-black);
+    border-radius: 10px;
+    text-align: center;
+}
 
+dialog button {
+    padding: 0.7rem 1.5rem;
+    background-color: var(--color-red);
+    color: var(--color-white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
 
 
 /* footer */

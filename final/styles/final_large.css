@@ -33,19 +33,4 @@
         gap: 1rem;
     }
 
-    #boosters {
-        flex-direction: row;
-        grid-template-columns: repeat(5, 1fr);
-        justify-content: space-between;
-        gap: 1rem;
-    }
-
-     #merchandise {
-        flex-direction: row;
-        grid-template-columns: repeat(5, 1fr);
-        justify-content: space-between;
-        gap: 1rem;
-    }
-
-    
 }

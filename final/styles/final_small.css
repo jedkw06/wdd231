@@ -296,7 +296,6 @@ dialog button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
-
 }
 
 
@@ -308,4 +307,12 @@ dialog button {
     text-align: center;
     padding: 1.5rem;
     margin-top: 2rem;
+}
+
+.my-foot a {
+    color: var(--color-white)
+}
+
+.my-foot a:hover {
+    color: var(--color-yellow)
 }

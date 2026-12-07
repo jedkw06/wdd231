@@ -33,7 +33,7 @@ export const boosters = [
         photoUrl: "images/rivals-booster.webp",
     },
     {
-        name: "Phantasmal Flames Elite Trainer Box",
+        name: "Phantasmal Flames ETB",
         price: 44.99,
         photoUrl: "images/phantasmal-etb.webp",
     },
@@ -48,7 +48,7 @@ export const boosters = [
         photoUrl: "images/black-booster.webp",
     },
     {
-        name: "Journey Together Elite Trainer Box",
+        name: "Journey Together ETB",
         price: 34.99,
         photoUrl: "images/journey-etb.webp",
     },

@@ -16,8 +16,8 @@ const boosterArea = document.querySelector("#boosters");
         {
             image.setAttribute("loading", "lazy");
         }
-        image.setAttribute("width", 400)
-        image.setAttribute("height", 300)
+        image.setAttribute("width", 170)
+        image.setAttribute("height", 200)
 
         card.appendChild(name);
         card.appendChild(image);
@@ -40,8 +40,8 @@ const boosterArea = document.querySelector("#boosters");
         {
             image.setAttribute("loading", "lazy");
         }
-        image.setAttribute("width", 400)
-        image.setAttribute("height", 300)
+        image.setAttribute("width", 170)
+        image.setAttribute("height", 200)
         button.textContent = "See Details"
 
         card.appendChild(name);
